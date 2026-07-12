@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .container {
+    width: 400px;
+    height: 300px;
+    background-color: rgb(197, 54, 38);
+    display: flex;
+    /* deixa o container flexivel*/
+    flex-direction: column;
+    /* deixa na vertical ( deitado)*/
+    justify-content: space-between;
+    /*alinhas de forma que o primeiro item e o ultima se destribua de fotmar igual no container */
+
+}
+.lado {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    /* espaço */
+}
+.direito {
+    align-items: flex-end; 
+    /* alinha os itens flexiveis ao final do eixo ( como o bloco é column ele vai para a direita)*/
+}
+.esquerdo {
+    align-items: flex-start;
+    /* alinha para o começo*/
+}
+.a {
+    width: 200px;
+    height: 30px;
+    background-color: #FFEE8C;
+
+}
+  </style>
+</head>
+<body>
+   <div class="container">
+        <div class="lado direito">
+            <div class="a"></div>
+            <div class="a"></div>
+            <div class="a"></div>
+        </div>
+        <div class="lado esquerdo">
+            <div class="a"></div>
+            <div class="a"></div>
+            <div class="a"></div>
+        </div>
+    </div>  
+</body>
+</html>
