@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+body{
+  background-color: fuchsia;
+}
+    </style>
+</head>
+<body>
+
+    <form action="atv11.html">
+      <label for="evento">Nome do Evento</label>
+        <input type="text" id="evento" nome="'evento" minlength="6"required>
+          <br><br>
+      <label for="data">Data do evento</label>
+        <input type="date" id="data" nome="data"placeholder="data da consulta">
+          <br><br>
+      <label for="h">Hora do evento</label>
+        <input type="time">
+      <label for="h">Hora de encerramento do evento</label>
+        <input type="time">
+          <br><br>
+      <label for="carros">Qual sera o tipo de evento?:</label>
+       <!-- lista que apareverar quando aperta no botao!-->
+        <select name="eventos" id="eventos">
+     <!--opcoes !--> 
+         <option value="volvo">: Palestrao</option>
+         <option value="saab">Oficina</option>
+         <option value="mercedes">Aula Extra</option>
+         <option value="audi">Reunião</option>
+         <option value="o">Outros</option>
+          <!-- comentario temporario!--> 
+         <option value="jeep" selected>eventos</option>
+        </select>
+         <!--lista de opcoes!-->
+      <p>Deseja certificacao?:</p>
+        <input type="radio" id="certSim" name="certificacao" value="Sim" required>
+         <!--type radio= so pode ter uma opcao!-->
+         <label for="certSim">Sim</label>
+          <input type="radio" id="certNao" name="certificacao" value="Não">
+         <label for="certNao">Não</label>
+           <br><br>
+         <p>Áreas de interesse:</p>
+          <input type="checkbox" id="a" name="a" value="bike">
+         <!--o type checkbox= pode ter uma ou mais opcoes!-->
+           <label for="a">Tecnologia </label><br/>
+          <input type="checkbox" id="a" name="a" value="carro">
+           <label for="a">Saúde</label><br/>
+          <input type="checkbox" id="a" name="a" value="moto">
+           <label for="a">Educação</label><br>
+          <input type="checkbox"id="a"name="a" value="educacao">
+           <label for="a">Artes</label><br>
+          <input type="checkbox"id="a"name="a" value="educacao">
+           <label for="a">Meio Ambiente</label>
+             <br><br>
+         <label for="cartaz">Anexar Cartaz do Evento (.jpg, .png, .pdf):</label>
+          <input type="file" id="cartaz" name="cartaz" accept=".jpg, .jpeg, .png, .pdf">
+          <!--type file= permiter anexar algum dogumento-->
+            <br><br>
+          <!-- Descrição quadra grando que pode colocar uma descricao -->
+         <label for="descricao">Descrição do Evento:</label>
+          <textarea id="descricao" name="descricao" rows="3" ></textarea>
+    <br><br>
+    <!-- Foto -->
+    <label for="foto">Foto do Estudante:</label>
+    <input type="file" id="foto" name="foto" accept="image/*" >
+    <button type="submit">Cadastrar Evento</button>
+    <!--botao -->
+  </form>
+
+  <script>
+    </form>
+</body>
+</html>

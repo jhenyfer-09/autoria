@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=f, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="atv9.html">
+      <p style="color: blue; font-size: 18px;">Texto azul com fonte de 18px</p>
+        <label for="n">Nome: </label>
+         <!-- O <label> é usado para criar um rótulo (descrição) para o campo de formulário.!-->
+        <input type="text" name="nome" id="n" placeholder="nome" maxlength="8" required > 
+         <!-- input : caixinha  text : somente letras  nome :É a “variável” do HTML, deve ser único
+          placeholder : comentario temporario maxlenghth: quantidades maxima de letras 
+          required:O campo tem que serpreenchido. !-->
+
+           <br><br>
+
+        <label for="s">Senha:</label>
+        <input type="text" name="senha" id="s" placeholder="senha" minlength="7">
+         <!-- minelength:quantidade minima de letras-!-->
+
+          <br><br>
+
+        <label style="color: blueviolet;" for="motivacional">Texto Motivacional:</label>
+         <input type="text"  id="motivacional" name="motivacional" maxlength="150" size="150" 
+ value="Acredite em si mesmo e em todas as suas capacidades." > 
+   <!--value: comentario dentro da caixa que pod ser mudado pelo o usuario  size: largura:de caixa -->
+            <br><br>
+
+    <!-- Campo frase do dia desabilitado -->
+        <label for="frase">Frase do Dia:</label>
+        <input type="text"id="frase" name="frase"size="150" value="A persistência realiza o impossível."  disabled>
+         <!-- disabled: inpedir o usuario mudar o comentario-!-->
+          <br><br>
+         
+        <input type="submit" value="enviar">
+     <!--submit: Botão
